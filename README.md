@@ -1,4 +1,5 @@
 # 💫 About Me
+> *"I don't just write front-end code — I build the moments users remember."*
 
 I'm Sumit Jha, a Front-End Developer who loves turning complex problems into clean, fast, and intuitive user interfaces. I specialize in React.js, Next.js, and TypeScript, and I care deeply about writing code that's not just functional, but reusable, scalable, and pleasant to work with.
 
